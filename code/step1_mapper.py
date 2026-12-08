@@ -5,28 +5,17 @@ from nltk.corpus import stopwords
     
 STOP_WORDS = set(stopwords.words('english'))
 
-Header_Footer = True
+in_content = True
 
 for line in sys.stdin:
     line = line.rstrip()
 
-    # Check for start of content marker
-    if '*** START OF' in line:
-        Header_Footer = False
-
-    # Check for end of content marker
-    if '*** END OF' in line:
-        Header_Footer = True
-
-    if Header_Footer:
-        pass
-
-    # Check for Table of Content
-    # Want to stetp in_content here, possibly also replace Header_Footer with in_content
+    # Check for start or end of header
+    if '======================================================================' in line:
+        in_content = not in_content
 
     # Process content only
-    in_content = True
-    if in_content:
+    if not in_content:
         pass
 
     # Extract words from lines

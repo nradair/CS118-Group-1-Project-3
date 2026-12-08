@@ -14,8 +14,8 @@ for line in sys.stdin:
     else:
         word_counts[word] = int(count)
 
-    # Sort by count (descending) and output
-    sorted_words = dict(sorted(word_counts.item(), key=lambda x: x.items(1), reverse=True))
+# Sort by count (descending) and output
+sorted_words = sorted(word_counts.items(), key=lambda x: x[1], reverse=True)
 
 # Print result
 for word, count in sorted_words:

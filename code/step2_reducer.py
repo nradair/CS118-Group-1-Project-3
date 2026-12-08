@@ -18,8 +18,8 @@ for line in sys.stdin:
         word_counts[word] = {}
         word_counts[word][year] = int(count)
 
-    # Sort by count (descending) and output
-    sorted_words = dict(sorted(word_counts.item(), key=lambda x: x.items(1).items(0), reverse=False))
+# Sort by count (descending) and output
+sorted_words = sorted(word_counts.items(), key=lambda x: x[1].items()[0], reverse=False)
 
 # Print result
 for word, count in sorted_words:
