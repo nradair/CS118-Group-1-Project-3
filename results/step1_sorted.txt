@@ -8873,7 +8873,6 @@ adventure	1
 adventure	1
 adventure	1
 adventure	1
-adventure	1
 adventured	1
 adventurer	1
 adventurer	1
@@ -8985,7 +8984,6 @@ adventures	1
 adventures	1
 adventures	1
 adventures	1
-adventures	1
 adventuress	1
 adventuress	1
 adventuress	1
@@ -9002,7 +9000,6 @@ adventurous	1
 adventurous	1
 adventurous	1
 adventurous	1
-adversary	1
 adversary	1
 adversary	1
 adversary	1
@@ -9475,7 +9472,6 @@ affable	1
 affable	1
 affably	1
 affably	1
-affair	1
 affair	1
 affair	1
 affair	1
@@ -11443,11 +11439,6 @@ agape	1
 agar	1
 agate	1
 agates	1
-agatha	1
-agatha	1
-agatha	1
-agatha	1
-agatha	1
 agatha	1
 agatha	1
 agatha	1
@@ -14625,10 +14616,6 @@ alkaloid	1
 alkaloid	1
 allah	1
 allah	1
-allan	1
-allan	1
-allan	1
-allan	1
 allan	1
 allan	1
 allan	1
@@ -35922,16 +35909,6 @@ arthur	1
 arthur	1
 arthur	1
 arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
-arthur	1
 article	1
 article	1
 article	1
@@ -43927,30 +43904,6 @@ authenticated	1
 authenticated	1
 authenticity	1
 authenticity	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
-author	1
 author	1
 author	1
 author	1
@@ -52589,7 +52542,6 @@ baskerville	1
 baskerville	1
 baskerville	1
 baskerville	1
-baskervilles	1
 baskervilles	1
 baskervilles	1
 baskervilles	1
@@ -71386,7 +71338,6 @@ body	1
 body	1
 body	1
 body	1
-body	1
 bodyguard	1
 bodyism	1
 bodymaster	1
@@ -72134,30 +72085,6 @@ bonâ	1
 boodhist	1
 boodle	1
 boohoo	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
-book	1
 book	1
 book	1
 book	1
@@ -74782,7 +74709,6 @@ bout	1
 bout	1
 bovington	1
 bovington	1
-bow	1
 bow	1
 bow	1
 bow	1
@@ -82741,9 +82667,6 @@ brown	1
 brown	1
 brown	1
 brown	1
-brown	1
-brown	1
-brown	1
 browne	1
 browner	1
 browner	1
@@ -82828,7 +82751,6 @@ brows	1
 brows	1
 browsing	1
 browsing	1
-bruce	1
 bruce	1
 bruce	1
 bruce	1
@@ -107623,8 +107545,6 @@ chesterton	1
 chesterton	1
 chesterton	1
 chesterton	1
-chesterton	1
-chesterton	1
 chestnut	1
 chestnut	1
 chestnut	1
@@ -109350,11 +109270,6 @@ christians	1
 christians	1
 christians	1
 christians	1
-christie	1
-christie	1
-christie	1
-christie	1
-christie	1
 christie	1
 christie	1
 christie	1
@@ -118370,7 +118285,6 @@ colliery	1
 collins	1
 collins	1
 collins	1
-collins	1
 collision	1
 collision	1
 collision	1
@@ -126654,15 +126568,6 @@ comrades	1
 comrades	1
 comradeship	1
 comradeship	1
-conan	1
-conan	1
-conan	1
-conan	1
-conan	1
-conan	1
-conan	1
-conan	1
-conan	1
 conan	1
 conan	1
 conan	1
@@ -153788,7 +153693,6 @@ daring	1
 daring	1
 daringly	1
 darjeeling	1
-dark	1
 dark	1
 dark	1
 dark	1
@@ -184336,7 +184240,6 @@ dormitory	1
 dormitory	1
 dorothy	1
 dorothy	1
-dorothy	1
 dorsal	1
 dose	1
 dose	1
@@ -186077,15 +185980,6 @@ dowry	1
 dowry	1
 dowry	1
 dowry	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
-doyle	1
 doyle	1
 doyle	1
 doyle	1
@@ -195356,10 +195250,6 @@ eddy	1
 eddying	1
 eden	1
 eden	1
-edgar	1
-edgar	1
-edgar	1
-edgar	1
 edgar	1
 edgar	1
 edgar	1
@@ -236896,8 +236786,6 @@ father	1
 father	1
 father	1
 father	1
-father	1
-father	1
 fatherly	1
 fatherly	1
 fathers	1
@@ -237361,7 +237249,6 @@ façade	1
 façade	1
 façade	1
 façade	1
-fear	1
 fear	1
 fear	1
 fear	1
@@ -262859,7 +262746,6 @@ four	1
 four	1
 four	1
 four	1
-four	1
 fournaye	1
 fournaye	1
 fournaye	1
@@ -272297,8 +272183,6 @@ gasps	1
 gasps	1
 gastini	1
 gastinidvor	1
-gaston	1
-gaston	1
 gaston	1
 gaston	1
 gaston	1
@@ -304318,7 +304202,6 @@ hand	1
 hand	1
 hand	1
 hand	1
-hand	1
 handbag	1
 handbag	1
 handbag	1
@@ -325598,9 +325481,6 @@ holmes	1
 holmes	1
 holmes	1
 holmes	1
-holmes	1
-holmes	1
-holmes	1
 holus	1
 holus	1
 holy	1
@@ -329418,7 +329298,6 @@ hound	1
 hound	1
 hound	1
 hound	1
-hound	1
 hounds	1
 hounds	1
 hounds	1
@@ -330484,7 +330363,6 @@ hours	1
 hours	1
 hours	1
 hours	1
-house	1
 house	1
 house	1
 house	1
@@ -348993,7 +348871,6 @@ innocence	1
 innocence	1
 innocence	1
 innocence	1
-innocence	1
 innocent	1
 innocent	1
 innocent	1
@@ -356235,7 +356112,6 @@ investigated	1
 investigated	1
 investigated	1
 investigated	1
-investigates	1
 investigates	1
 investigates	1
 investigates	1
@@ -380547,7 +380423,6 @@ last	1
 last	1
 last	1
 last	1
-last	1
 lasted	1
 lasted	1
 lasted	1
@@ -390332,8 +390207,6 @@ leper	1
 leper	1
 lepidoptera	1
 leprosy	1
-leroux	1
-leroux	1
 leroux	1
 leroux	1
 leroux	1
@@ -401525,7 +401398,6 @@ linking	1
 linking	1
 linking	1
 linking	1
-links	1
 links	1
 links	1
 links	1
@@ -416054,7 +415926,6 @@ lord	1
 lord	1
 lord	1
 lord	1
-lord	1
 lording	1
 lordly	1
 lordly	1
@@ -427153,7 +427024,6 @@ mammalia	1
 mammon	1
 mammon	1
 mammoth	1
-man	1
 man	1
 man	1
 man	1
@@ -445698,7 +445568,6 @@ memoirs	1
 memoirs	1
 memoirs	1
 memoirs	1
-memoirs	1
 memorable	1
 memorable	1
 memorable	1
@@ -453379,7 +453248,6 @@ milly	1
 milly	1
 milly	1
 milman	1
-milne	1
 milne	1
 milne	1
 milner	1
@@ -464760,7 +464628,6 @@ moonstone	1
 moonstone	1
 moonstone	1
 moonstone	1
-moonstone	1
 moonstones	1
 moony	1
 moony	1
@@ -473800,7 +473667,6 @@ murder	1
 murder	1
 murder	1
 murder	1
-murder	1
 murdered	1
 murdered	1
 murdered	1
@@ -478490,7 +478356,6 @@ mysterious	1
 mysterious	1
 mysterious	1
 mysterious	1
-mysterious	1
 mysteriously	1
 mysteriously	1
 mysteriously	1
@@ -478504,8 +478369,6 @@ mysteriously	1
 mysteriously	1
 mysteriously	1
 mysteriously	1
-mystery	1
-mystery	1
 mystery	1
 mystery	1
 mystery	1
@@ -492822,7 +492685,6 @@ night	1
 night	1
 night	1
 night	1
-night	1
 nightcap	1
 nightdress	1
 nightdress	1
@@ -498927,7 +498789,6 @@ nouvelle	1
 nov	1
 nova	1
 novalis	1
-novel	1
 novel	1
 novel	1
 novel	1
@@ -527045,7 +526906,6 @@ partington	1
 partington	1
 partington	1
 partington	1
-partington	1
 partisan	1
 partisan	1
 partisan	1
@@ -538082,7 +537942,6 @@ peter	1
 peter	1
 peter	1
 peter	1
-peter	1
 petered	1
 petered	1
 peterhof	1
@@ -544641,7 +544500,6 @@ plans	1
 plans	1
 plans	1
 plans	1
-plans	1
 plant	1
 plant	1
 plant	1
@@ -547378,10 +547236,6 @@ poe	1
 poe	1
 poe	1
 poe	1
-poe	1
-poe	1
-poe	1
-poe	1
 poem	1
 poem	1
 poem	1
@@ -548938,7 +548792,6 @@ points	1
 points	1
 points	1
 points	1
-poirot	1
 poirot	1
 poirot	1
 poirot	1
@@ -589052,7 +588905,6 @@ red	1
 red	1
 red	1
 red	1
-red	1
 redactor	1
 reddened	1
 reddened	1
@@ -589226,7 +589078,6 @@ reentered	1
 reentered	1
 reentered	1
 reentered	1
-rees	1
 rees	1
 rees	1
 reestablishing	1
@@ -601288,7 +601139,6 @@ return	1
 return	1
 return	1
 return	1
-return	1
 returned	1
 returned	1
 returned	1
@@ -608876,7 +608726,6 @@ rooks	1
 rooks	1
 rooks	1
 rooks	1
-room	1
 room	1
 room	1
 room	1
@@ -635078,7 +634927,6 @@ say	1
 say	1
 sayers	1
 sayers	1
-sayers	1
 sayin	1
 sayin	1
 saying	1
@@ -636258,7 +636106,6 @@ scarfpins	1
 scarification	1
 scarlatti	1
 scarlatti	1
-scarlet	1
 scarlet	1
 scarlet	1
 scarlet	1
@@ -640487,8 +640334,6 @@ secrecy	1
 secrecy	1
 secrecy	1
 secrecy	1
-secret	1
-secret	1
 secret	1
 secret	1
 secret	1
@@ -659020,9 +658865,6 @@ sherlock	1
 sherlock	1
 sherlock	1
 sherlock	1
-sherlock	1
-sherlock	1
-sherlock	1
 sherlocking	1
 sherlocky	1
 sherlocky	1
@@ -666354,7 +666196,6 @@ sights	1
 sights	1
 sightseers	1
 sigismond	1
-sign	1
 sign	1
 sign	1
 sign	1
@@ -711223,7 +711064,6 @@ study	1
 study	1
 study	1
 study	1
-study	1
 studying	1
 studying	1
 studying	1
@@ -711639,7 +711479,6 @@ style	1
 style	1
 style	1
 styled	1
-styles	1
 styles	1
 styles	1
 styles	1
@@ -715429,7 +715268,6 @@ suicide	1
 suicides	1
 suicides	1
 suicides	1
-suit	1
 suit	1
 suit	1
 suit	1
@@ -789308,7 +789146,6 @@ valley	1
 valley	1
 valley	1
 valley	1
-valley	1
 valleys	1
 valleys	1
 valleys	1
@@ -796014,8 +795851,6 @@ voluble	1
 volubly	1
 volubly	1
 volubly	1
-volume	1
-volume	1
 volume	1
 volume	1
 volume	1
@@ -818772,7 +818607,6 @@ whose	1
 whose	1
 whose	1
 whose	1
-whose	1
 whoso	1
 whosoever	1
 whys	1
@@ -820230,7 +820064,6 @@ wilfully	1
 wilhelm	1
 wilkie	1
 wilkie	1
-wilkie	1
 wilkins	1
 wilkins	1
 wilkins	1
@@ -820636,7 +820469,6 @@ wimpole	1
 wimpole	1
 wimpole	1
 wimpole	1
-wimsey	1
 wimsey	1
 wimsey	1
 wimsey	1
@@ -823047,7 +822879,6 @@ wiry	1
 wiry	1
 wiry	1
 wiry	1
-wisdom	1
 wisdom	1
 wisdom	1
 wisdom	1
@@ -832021,8 +831852,6 @@ workmen	1
 workpeople	1
 workpeople	1
 workpeople	1
-works	1
-works	1
 works	1
 works	1
 works	1
@@ -841642,30 +841471,6 @@ year	1
 year	1
 year	1
 year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
-year	1
 yearer	1
 yearly	1
 yearly	1
@@ -842405,7 +842210,6 @@ yelled	1
 yelling	1
 yelling	1
 yelling	1
-yellow	1
 yellow	1
 yellow	1
 yellow	1

@@ -31,7 +31,7 @@ for line in sys.stdin:
     if not in_content:
         if 'Year:' in line:
             year = int(line.split(':')[1].strip())
-        pass
+        continue
 
     # Extract words from lines
     words = re.findall(r'\b[\w\']+\b', line)

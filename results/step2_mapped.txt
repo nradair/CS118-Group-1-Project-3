@@ -7945,7 +7945,6 @@ upon	1908	1
 said	1908	1
 could	1908	1
 little	1908	1
-holmes	1908	1
 holmes	1892	1
 holmes	1892	1
 one	1892	1
@@ -20754,7 +20753,6 @@ one	1902	1
 think	1902	1
 little	1902	1
 way	1902	1
-man	1902	1
 man	1924	1
 man	1924	1
 house	1924	1
@@ -24469,7 +24467,6 @@ like	1924	1
 little	1924	1
 think	1924	1
 one	1924	1
-holmes	1924	1
 holmes	1894	1
 one	1894	1
 room	1894	1
@@ -42829,7 +42826,6 @@ must	1920	1
 man	1920	1
 said	1920	1
 two	1920	1
-room	1920	1
 room	1907	1
 time	1907	1
 come	1907	1
@@ -45875,7 +45871,6 @@ two	1907	1
 two	1907	1
 two	1907	1
 two	1907	1
-house	1907	1
 house	1922	1
 like	1922	1
 one	1922	1
@@ -49582,7 +49577,6 @@ two	1922	1
 said	1922	1
 think	1922	1
 well	1922	1
-holmes	1922	1
 holmes	1905	1
 came	1905	1
 upon	1905	1

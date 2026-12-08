@@ -15354,7 +15354,6 @@ holmes	1908	1
 holmes	1908	1
 holmes	1908	1
 holmes	1908	1
-holmes	1908	1
 holmes	1915	1
 holmes	1915	1
 holmes	1915	1
@@ -15863,7 +15862,6 @@ holmes	1920	1
 holmes	1920	1
 holmes	1920	1
 holmes	1920	1
-holmes	1922	1
 holmes	1922	1
 holmes	1922	1
 holmes	1922	1
@@ -15878,7 +15876,6 @@ holmes	1923	1
 holmes	1923	1
 holmes	1923	1
 holmes	1924	1
-holmes	1924	1
 house	1845	1
 house	1845	1
 house	1845	1
@@ -16946,7 +16943,6 @@ house	1905	1
 house	1905	1
 house	1905	1
 house	1905	1
-house	1907	1
 house	1907	1
 house	1907	1
 house	1907	1
@@ -29247,7 +29243,6 @@ man	1902	1
 man	1902	1
 man	1902	1
 man	1902	1
-man	1902	1
 man	1905	1
 man	1905	1
 man	1905	1
@@ -43655,7 +43650,6 @@ room	1917	1
 room	1917	1
 room	1917	1
 room	1917	1
-room	1920	1
 room	1920	1
 room	1920	1
 room	1920	1

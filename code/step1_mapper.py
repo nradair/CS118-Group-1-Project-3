@@ -16,7 +16,7 @@ for line in sys.stdin:
 
     # Process content only
     if not in_content:
-        pass
+        continue
 
     # Extract words from lines
     words = re.findall(r'\b[\w\']+\b', line)

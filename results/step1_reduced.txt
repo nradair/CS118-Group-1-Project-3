@@ -1,6 +1,6 @@
 said	8760
 one	6528
-man	5119
+man	5118
 would	5098
 could	4229
 upon	3773
@@ -9,12 +9,12 @@ know	3319
 see	3251
 time	3222
 little	3118
-room	3018
+room	3017
 like	2817
 two	2689
-holmes	2553
+holmes	2550
 say	2534
-house	2444
+house	2443
 way	2440
 must	2391
 back	2379
@@ -24,7 +24,7 @@ sir	2286
 door	2273
 came	2122
 yes	2101
-night	2064
+night	2063
 may	2062
 good	2053
 first	2035
@@ -33,8 +33,8 @@ made	2024
 never	1986
 might	1979
 face	1966
-last	1873
-hand	1860
+last	1872
+hand	1859
 much	1852
 found	1827
 went	1764
@@ -61,7 +61,7 @@ right	1469
 heard	1467
 shall	1456
 get	1447
-poirot	1442
+poirot	1441
 make	1440
 great	1435
 without	1428
@@ -92,7 +92,7 @@ rather	1121
 course	1119
 done	1112
 going	1091
-father	1089
+father	1087
 told	1079
 life	1062
 anything	1048
@@ -127,8 +127,8 @@ hands	906
 looking	904
 police	891
 perhaps	887
-brown	876
 london	876
+brown	873
 dear	872
 watson	867
 whole	864
@@ -159,8 +159,8 @@ gone	734
 people	734
 believe	728
 evening	724
-lord	723
 new	723
+lord	722
 already	718
 leave	713
 dead	706
@@ -175,13 +175,13 @@ ask	683
 fact	681
 bed	680
 together	676
-body	675
+body	674
 possible	672
-dark	666
 reason	666
+dark	665
 suppose	664
 idea	662
-murder	661
+murder	660
 almost	659
 hear	659
 person	659
@@ -255,10 +255,10 @@ everything	513
 spoke	513
 present	511
 answer	508
-secret	507
 held	506
 walked	506
 wish	506
+secret	505
 chair	502
 interest	502
 among	500
@@ -278,7 +278,7 @@ either	486
 home	485
 chance	484
 hope	484
-red	483
+red	482
 began	481
 clock	481
 best	479
@@ -286,7 +286,7 @@ turn	478
 call	477
 gentleman	477
 daughter	475
-four	474
+four	473
 pocket	473
 heredith	472
 outside	471
@@ -304,9 +304,9 @@ fell	456
 family	455
 madame	455
 lost	454
-whose	454
-return	451
+whose	453
 near	450
+return	450
 train	450
 met	449
 rose	449
@@ -331,16 +331,15 @@ diamond	423
 water	423
 late	417
 reached	416
-book	415
 ten	415
 close	414
-fear	414
 husband	414
 natacha	414
 exactly	413
+fear	413
 impossible	412
 led	412
-sherlock	412
+sherlock	409
 sitting	409
 renauld	408
 john	405
@@ -351,7 +350,8 @@ wanted	399
 figure	397
 attention	395
 hours	395
-peter	394
+peter	393
+book	391
 order	391
 view	390
 nearly	389
@@ -375,7 +375,7 @@ several	371
 position	370
 remarked	370
 dinner	369
-mystery	367
+mystery	365
 key	364
 used	363
 flambeau	362
@@ -422,7 +422,6 @@ arrived	331
 big	331
 slowly	330
 watch	330
-year	330
 james	328
 ago	327
 seem	327
@@ -455,15 +454,15 @@ fire	318
 likely	318
 beyond	317
 immediately	316
-affair	315
 thank	315
+affair	314
 bedroom	314
 opinion	314
 inside	313
 priest	313
 steps	312
 length	310
-yellow	310
+yellow	309
 caught	308
 grey	308
 forward	307
@@ -471,6 +470,7 @@ heavy	307
 koupriane	306
 line	306
 trouble	306
+year	306
 usual	305
 box	304
 human	304
@@ -600,9 +600,9 @@ whatever	253
 court	252
 knowledge	252
 servant	252
-sign	252
 ill	251
 quietly	251
+sign	251
 stand	251
 theory	251
 yesterday	251
@@ -707,12 +707,12 @@ sprang	221
 points	220
 result	220
 river	220
-study	220
 thousand	220
 cause	219
 drawing	219
 ordinary	219
 plain	219
+study	219
 trying	219
 distance	218
 easily	218
@@ -850,7 +850,6 @@ clearly	183
 dining	183
 examination	183
 fashion	183
-mysterious	183
 remain	183
 repeated	183
 tragedy	183
@@ -859,6 +858,7 @@ arrested	182
 clue	182
 ears	182
 lamp	182
+mysterious	182
 passing	182
 west	182
 blow	181
@@ -902,10 +902,10 @@ touch	174
 visitor	174
 disappeared	173
 instead	173
-moonstone	173
 nervous	173
 nine	173
 altogether	172
+moonstone	172
 murmured	172
 bear	170
 downstairs	170
@@ -984,7 +984,6 @@ fool	158
 jacques	158
 lead	158
 neck	158
-suit	158
 tea	158
 ablewhite	157
 happen	157
@@ -992,6 +991,7 @@ hole	157
 prepared	157
 rapidly	157
 somebody	157
+suit	157
 unusual	157
 bright	156
 dressing	156
@@ -1055,7 +1055,6 @@ edge	148
 famous	148
 heaven	148
 king	148
-plans	148
 pushed	148
 putting	148
 suspect	148
@@ -1066,6 +1065,7 @@ excited	147
 fair	147
 loved	147
 penelope	147
+plans	147
 pounds	147
 reasons	147
 rich	147
@@ -1205,7 +1205,6 @@ sufficient	132
 thipps	132
 weapon	132
 admitted	131
-arthur	131
 forty	131
 knees	131
 main	131
@@ -1288,13 +1287,14 @@ plainly	122
 possibility	122
 removed	122
 undoubtedly	122
-valley	122
 ways	122
 wing	122
 anyway	121
+arthur	121
 kindly	121
 pleasant	121
 usually	121
+valley	121
 anyhow	120
 board	120
 careful	120
@@ -1305,7 +1305,6 @@ luck	120
 particularly	120
 pity	120
 various	120
-adventure	119
 deeply	119
 described	119
 fully	119
@@ -1315,6 +1314,7 @@ learn	119
 previous	119
 shop	119
 superintendent	119
+adventure	118
 cleared	118
 forehead	118
 jewel	118
@@ -1580,8 +1580,6 @@ envelope	96
 exceedingly	96
 figures	96
 horses	96
-hound	96
-innocence	96
 listening	96
 lonely	96
 occasionally	96
@@ -1598,6 +1596,8 @@ directly	95
 driven	95
 fault	95
 flowers	95
+hound	95
+innocence	95
 laboratory	95
 mcginty	95
 midnight	95
@@ -1848,7 +1848,6 @@ throwing	80
 truly	80
 wilson	80
 acted	79
-adventures	79
 bare	79
 bought	79
 cigarette	79
@@ -1863,6 +1862,7 @@ speech	79
 sugg	79
 vanished	79
 waste	79
+adventures	78
 announced	78
 apart	78
 ashamed	78
@@ -1879,7 +1879,6 @@ habits	78
 melancholy	78
 officers	78
 opium	78
-poe	78
 press	78
 scandal	78
 sounds	78
@@ -1929,7 +1928,6 @@ tufnell	76
 wearing	76
 witnesses	76
 wondered	76
-author	75
 beast	75
 bicycle	75
 coincidence	75
@@ -1978,6 +1976,7 @@ list	74
 overcoat	74
 patience	74
 plunged	74
+poe	74
 record	74
 reflected	74
 robinson	74
@@ -2118,7 +2117,6 @@ stated	69
 successful	69
 tracks	69
 whisper	69
-works	69
 appeal	68
 arose	68
 brandy	68
@@ -2162,6 +2160,7 @@ shed	67
 sunday	67
 unhappy	67
 wedding	67
+works	67
 younger	67
 bold	66
 boys	66
@@ -2186,7 +2185,6 @@ authority	65
 bauerstein	65
 begged	65
 bodies	65
-bow	65
 brass	65
 disease	65
 distinguished	65
@@ -2210,6 +2208,7 @@ actual	64
 afford	64
 answering	64
 boudoir	64
+bow	64
 chosen	64
 closing	64
 commit	64
@@ -2336,7 +2335,6 @@ taste	61
 throughout	61
 trousers	61
 vestibule	61
-volume	61
 whilst	61
 yardly	61
 accustomed	60
@@ -2397,13 +2395,12 @@ risen	59
 smaller	59
 stars	59
 stayed	59
-styles	59
 surrounded	59
 theories	59
 tore	59
 tragic	59
 troubled	59
-wimsey	59
+volume	59
 alas	58
 argument	58
 avoid	58
@@ -2428,7 +2425,9 @@ roll	58
 signed	58
 stanhill	58
 string	58
+styles	58
 temple	58
+wimsey	58
 accordingly	57
 belonged	57
 bewildered	57
@@ -2632,6 +2631,7 @@ uniform	52
 unlocked	52
 vision	52
 accidentally	51
+author	51
 complexion	51
 deed	51
 deliberately	51
@@ -3033,7 +3033,6 @@ luncheon	43
 mixture	43
 nails	43
 nihilists	43
-novel	43
 pedler	43
 privately	43
 proprietor	43
@@ -3100,6 +3099,7 @@ mortal	42
 moscow	42
 nephew	42
 net	42
+novel	42
 offices	42
 persuaded	42
 rattled	42
@@ -3436,7 +3436,6 @@ relatives	37
 remote	37
 ridiculous	37
 rubbed	37
-scarlet	37
 season	37
 sheep	37
 stricken	37
@@ -3504,6 +3503,7 @@ resolute	36
 retreat	36
 rifle	36
 royal	36
+scarlet	36
 significance	36
 smear	36
 solitude	36
@@ -3895,7 +3895,6 @@ inconceivable	31
 inscription	31
 kilmorden	31
 ledge	31
-links	31
 lodger	31
 lyons	31
 marsh	31
@@ -3971,7 +3970,6 @@ coats	30
 color	30
 complicated	30
 compliment	30
-conan	30
 concierges	30
 connect	30
 consent	30
@@ -3982,7 +3980,6 @@ debts	30
 delicacy	30
 despatch	30
 dined	30
-doyle	30
 empire	30
 enable	30
 etoile	30
@@ -4003,6 +4000,7 @@ labor	30
 labour	30
 lapse	30
 likes	30
+links	30
 lion	30
 lots	30
 madman	30
@@ -4320,7 +4318,6 @@ dimly	27
 disgrace	27
 dislike	27
 dusty	27
-edgar	27
 educated	27
 elegant	27
 epinay	27
@@ -4507,7 +4504,6 @@ unseen	26
 varied	26
 verdict	26
 widow	26
-wisdom	26
 wiser	26
 wit	26
 wonderfully	26
@@ -4674,6 +4670,7 @@ victims	25
 wales	25
 walter	25
 waves	25
+wisdom	25
 woodley	25
 wrists	25
 accomplish	24
@@ -4814,7 +4811,6 @@ agra	23
 alarming	23
 alec	23
 alice	23
-allan	23
 ascending	23
 association	23
 atrocious	23
@@ -4849,6 +4845,7 @@ discoloured	23
 dish	23
 drifting	23
 earned	23
+edgar	23
 emptied	23
 endeavored	23
 engage	23
@@ -5158,6 +5155,7 @@ colossal	21
 commented	21
 compartment	21
 comrade	21
+conan	21
 corridors	21
 crawled	21
 crawling	21
@@ -5174,6 +5172,7 @@ discipline	21
 dissecting	21
 ditch	21
 doings	21
+doyle	21
 dragging	21
 drusilla	21
 dutch	21
@@ -5473,6 +5472,7 @@ absurdly	19
 academy	19
 affectionate	19
 aided	19
+allan	19
 allowance	19
 almighty	19
 amiss	19
@@ -6129,7 +6129,6 @@ bishop	16
 blacker	16
 bond	16
 boundary	16
-bruce	16
 bruno	16
 calais	16
 camberwell	16
@@ -6356,6 +6355,7 @@ bowing	15
 bravely	15
 breathlessly	15
 brightest	15
+bruce	15
 buenos	15
 builder	15
 calculation	15
@@ -6520,7 +6520,6 @@ overlooking	15
 painter	15
 pane	15
 parcels	15
-partington	15
 patches	15
 patron	15
 peculiarities	15
@@ -6677,7 +6676,6 @@ attentive	14
 bankers	14
 barrels	14
 barrier	14
-baskervilles	14
 bazaar	14
 beggar	14
 belgian	14
@@ -6842,6 +6840,7 @@ pan	14
 panel	14
 panelled	14
 partial	14
+partington	14
 payment	14
 peeping	14
 perusal	14
@@ -6934,7 +6933,6 @@ woking	14
 acid	13
 adair	13
 advancing	13
-agatha	13
 agreeable	13
 airily	13
 akin	13
@@ -6950,6 +6948,7 @@ arsenate	13
 assailant	13
 atheist	13
 awaits	13
+baskervilles	13
 betting	13
 bogus	13
 bookcase	13
@@ -7778,7 +7777,6 @@ cavern	11
 charpentier	11
 chat	11
 chestnuts	11
-christie	11
 clapping	11
 claret	11
 classic	11
@@ -9350,6 +9348,7 @@ adduced	8
 advent	8
 adventurous	8
 affording	8
+agatha	8
 agencies	8
 agreeing	8
 ale	8
@@ -9710,7 +9709,6 @@ mathilde	8
 matron	8
 measurements	8
 measuring	8
-memoirs	8
 mer	8
 merchants	8
 merciless	8
@@ -10047,7 +10045,6 @@ acumen	7
 adjourned	7
 adjust	7
 adored	7
-adversary	7
 affectation	7
 affirmative	7
 affirmed	7
@@ -10545,6 +10542,7 @@ mechanism	7
 meddle	7
 mediterranean	7
 mellow	7
+memoirs	7
 memoranda	7
 mercenary	7
 merged	7
@@ -10975,6 +10973,7 @@ adam	6
 adjusting	6
 administer	6
 adorable	6
+adversary	6
 advertise	6
 aeroplane	6
 affections	6
@@ -11096,11 +11095,11 @@ chaff	6
 chaps	6
 chatter	6
 cheetah	6
-chesterton	6
 childishly	6
 chilled	6
 chiming	6
 chip	6
+christie	6
 christine	6
 circulated	6
 clairvoyance	6
@@ -11355,7 +11354,6 @@ gambling	6
 games	6
 garish	6
 gaslight	6
-gaston	6
 geniality	6
 genteel	6
 gerald	6
@@ -11505,7 +11503,6 @@ lending	6
 lengthened	6
 leon	6
 leper	6
-leroux	6
 lessening	6
 levett	6
 liar	6
@@ -13582,6 +13579,7 @@ checks	4
 cheered	4
 cherub	4
 chested	4
+chesterton	4
 chevalier	4
 chewed	4
 chez	4
@@ -13622,7 +13620,6 @@ coincide	4
 colder	4
 collectively	4
 collided	4
-collins	4
 colony	4
 colossus	4
 combated	4
@@ -14007,6 +14004,7 @@ galvanized	4
 garb	4
 garrulous	4
 garter	4
+gaston	4
 gathers	4
 gayest	4
 gayly	4
@@ -14187,7 +14185,6 @@ intractable	4
 intrusive	4
 invasion	4
 inventor	4
-investigates	4
 inviolate	4
 invoke	4
 invoked	4
@@ -14246,6 +14243,7 @@ leafy	4
 leatherhead	4
 leathers	4
 lectures	4
+leroux	4
 lesions	4
 levers	4
 liberated	4
@@ -15500,6 +15498,7 @@ coining	3
 colegrove	3
 collared	3
 collectors	3
+collins	3
 collusion	3
 colombier	3
 coloring	3
@@ -15780,7 +15779,6 @@ donned	3
 doormat	3
 doorways	3
 dormitory	3
-dorothy	3
 dour	3
 dove	3
 doze	3
@@ -16325,6 +16323,7 @@ intrusted	3
 intuitive	3
 invaders	3
 inventing	3
+investigates	3
 investments	3
 invigorated	3
 invisibility	3
@@ -16550,7 +16549,6 @@ mightily	3
 mihi	3
 mike	3
 millionaires	3
-milne	3
 mineral	3
 mingling	3
 minority	3
@@ -16976,7 +16974,6 @@ reds	3
 reduce	3
 reedy	3
 reeking	3
-rees	3
 reeves	3
 refilled	3
 reflector	3
@@ -17105,7 +17102,6 @@ saturated	3
 saucily	3
 savings	3
 sawyer	3
-sayers	3
 scaffolding	3
 scala	3
 scaling	3
@@ -17661,7 +17657,6 @@ wholesale	3
 wielded	3
 wigmore	3
 wildness	3
-wilkie	3
 willabys	3
 wilted	3
 windigate	3
@@ -18844,6 +18839,7 @@ doorbell	2
 doorkeys	2
 dope	2
 dore	2
+dorothy	2
 doses	2
 dough	2
 doughy	2
@@ -20043,6 +20039,7 @@ militates	2
 milkmen	2
 millbank	2
 mills	2
+milne	2
 milor	2
 milton	2
 mincing	2
@@ -20751,6 +20748,7 @@ redouble	2
 redoubled	2
 redoubtable	2
 reefs	2
+rees	2
 referee	2
 reflux	2
 refolding	2
@@ -20946,6 +20944,7 @@ savant	2
 savants	2
 saviour	2
 sawing	2
+sayers	2
 sayin	2
 scandalous	2
 scantily	2
@@ -21856,6 +21855,7 @@ wickedly	2
 widowed	2
 widows	2
 wildernesses	2
+wilkie	2
 willaby	2
 willesden	2
 wincing	2
